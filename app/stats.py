@@ -2,7 +2,7 @@
 
 
 def moyenne(x):
-    return sum(x) / len(x)
+    return round(sum(x) / len(x), 2)
 
 
 def mediane(x):
