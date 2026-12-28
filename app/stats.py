@@ -2,7 +2,7 @@
 
 
 def moyenne(x):
-    return sum(x) / len(x)  # moyenne arithmétique
+    return round(sum(x) / len(x), 2)  # moyenne arithmétique
 
 
 def mediane(x):
@@ -11,6 +11,8 @@ def mediane(x):
     if n % 2 == 1:
         return x[n // 2]
     return (x[n // 2 - 1] + x[n // 2]) / 2
+
+
 def variance(x):
     m = moyenne(x)
     return sum((v - m) ** 2 for v in x) / len(x)
